@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Mada", system-ui, sans-serif;
+  background-color: #05060f;
+  color: #ffffff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.has-target-cursor,
+  body.has-target-cursor * {
+    cursor: none !important;
+  }
+}
+
+/* Figma "Card": 2px #7230d0 border, purple-gray-purple gradient, white glow. */
+.fig-card {
+  position: relative;
+  border: 2px solid #7230d0;
+  background: linear-gradient(
+    to bottom,
+    rgba(133, 86, 198, 0.3) 0%,
+    rgba(64, 64, 64, 0.3) 50%,
+    rgba(133, 86, 198, 0.3) 100%
+  );
+  box-shadow: 0 0 160px 0 rgba(255, 255, 255, 0.22),
+    inset 0 0 45px 0 rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(114, 48, 208, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
